@@ -1,19 +1,18 @@
-# Vee-usuals static website
+# Vee-usuals website
 
-A responsive, plain HTML/CSS/JavaScript website. No build step or framework is required.
+Responsive static website built with HTML, CSS and vanilla JavaScript. No framework, package installation or build command is required.
 
-## Files
-- `index.html` — page content, SEO/social metadata and contact form
-- `styles.css` — responsive layout, brand variables, typography and motion
-- `script.js` — mobile menu, scroll reveals, current year and email fallback
-- `favicon.svg` — editable Vee-usuals favicon placeholder
-- `images/brand-portrait.png` — supplied portrait used in the About section
+## Project files
+- `index.html` — page content, metadata, services, portfolio and contact form
+- `styles.css` — responsive layout, brand styling and motion
+- `script.js` — mobile navigation, scroll reveals, footer year and email enquiry fallback
+- `favicon.svg` — Vee-usuals favicon
 
-## Preview locally
-Open `index.html` in a browser, or use any static file server. Upload the folder to a static host such as Vercel; no build command is needed.
+## Deploy with Vercel
+Import this GitHub repository into Vercel as a **Other** / static project. Leave the build command and output directory empty (or use `.` as the output directory). Every push to `main` can then trigger a production deployment when Git integration is enabled.
 
-## Connect a form service
-The form currently validates fields and opens the visitor's email app with a pre-filled enquiry to `visionozuah@gmail.com`. To collect submissions without relying on the visitor's email app, connect a form endpoint and update the form action in `index.html`.
+## Contact form
+The form currently opens the visitor's email app with a pre-filled enquiry to `visionozuah@gmail.com`. Connect a form endpoint if you want submissions stored without relying on the visitor's email app.
 
 ## Before launch
-Replace illustrative imagery and placeholder testimonials with approved brand assets and verified client feedback. Add social profile URLs and confirm contact details before publishing.
+Portfolio and About imagery are illustrative remote images. Replace them with approved Vee-usuals assets. Replace the testimonial placeholders with verified client feedback and add the studio's social profile links.
