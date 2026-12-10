@@ -63,8 +63,8 @@ body{font-size:calc(17px * var(--type-scale,1))}
 }
 
 
-/* Conversion-focused refinement: clear hierarchy, confident CTAs and consistent alignment */
-:root{--gold:#bd9658;--copy-width:62ch}
+/* Conversion-focused refinement: clearer hierarchy, stronger existing CTAs and consistent alignment */
+:root{--copy-width:62ch}
 body{line-height:1.7;letter-spacing:.012em}
 .container{max-width:1240px}
 section .container{width:min(1240px,100% - 2*var(--gutter))}
@@ -72,15 +72,12 @@ section .container{width:min(1240px,100% - 2*var(--gutter))}
 .hero-copy,.about-copy,.contact-copy{max-width:620px}
 .hero h1,.section-heading h2,.about-copy h2,.contact-copy h2,.cta-panel h2{letter-spacing:-.025em;line-height:1.12}
 .hero-intro,.split-heading>p,.service-card>p:last-child,.about-copy>p:not(.eyebrow),.centered-heading>p:last-child,.process-step p,.contact-copy>p:not(.eyebrow),.cta-panel>div>p:last-child{line-height:1.75;max-width:var(--copy-width)}
-.button{background:var(--gold);color:#142f27;font-weight:700;letter-spacing:.035em;border:1px solid var(--gold);padding:16px 24px}
-.button:hover{background:#d0ad75;color:#102f27;border-color:#d0ad75}
-.button-outline{background:transparent;color:var(--ivory);border-color:rgba(246,242,233,.65)}
-.button-outline:hover{background:var(--ivory);color:var(--forest);border-color:var(--ivory)}
-.nav-cta,.desktop-cta{font-weight:700}
+.button{font-weight:700;letter-spacing:.035em;padding:16px 24px}
+.nav-cta,.desktop-cta,.form-submit{font-weight:700}
 .service-card h3,.process-step h3,.project-card h3{letter-spacing:-.015em;line-height:1.2}
-.service-card,.process-step,.testimonial-card{ text-align:left }
+.service-card,.process-step,.testimonial-card{text-align:left}
 .section-heading{max-width:100%}
 .centered-heading{margin-inline:auto;text-align:center}
 .contact-form{align-self:start}
-.form-submit{font-weight:700;min-height:54px}
+.form-submit{min-height:54px}
 @media(max-width:680px){.hero-actions .button{min-height:54px}.hero-intro{line-height:1.75}.section-heading{margin-bottom:32px}.service-card{padding:26px 24px}.cta-panel>.button{width:100%;justify-content:center}.contact-form{width:100%}}
