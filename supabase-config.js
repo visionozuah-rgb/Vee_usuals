@@ -1,0 +1,1 @@
+export const SUPABASE_URL="https://waswzyolkwnphbcaagzr.supabase.co";export const SUPABASE_PUBLISHABLE_KEY="sb_publishable_7jcqwSF-gQjnQZQUeUFvEg_AEqYCKfO";
